@@ -1,10 +1,14 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/atitlan-mobile.svg">
-  <img src="./assets/atitlan.svg" width="100%" alt="Emilio García · Desarrollador full-stack en Guatemala. Amanecer en el lago de Atitlán.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/layers-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/layers-still.svg">
+  <source media="(max-width: 600px)" srcset="./assets/layers-mobile.svg">
+  <img src="./assets/layers.svg" width="100%" alt="Emilio García · Full-stack Developer">
 </picture>
 
-Desarrollo sistemas de seguros con **Angular y .NET**. Me gusta cuidar tanto el atajo de teclado que alguien usa a diario como la API que lleva su carné a **Google Wallet**.
+I build insurance software with **Angular and .NET**. I care about the keyboard shortcut someone uses every day as much as the API that puts their insurance card in **Google Wallet**.
 
-También trabajo con **IA** para extraer y validar datos de facturas y tarjetas de circulación de Guatemala.
+I also use **AI** to extract and verify data from invoices and vehicle registrations.
 
-[Portafolio](https://egarciaf2.com/) &nbsp;·&nbsp; [Proyectos](https://egarciaf2.com/#proyectos) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/egarciaf2/)
+*I build things, break things and make them better. Angular · .NET · AI · Always curious.*
+
+[Portfolio](https://egarciaf2.com/) &nbsp;·&nbsp; [Projects](https://egarciaf2.com/#proyectos) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/egarciaf2/)
